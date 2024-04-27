@@ -1,4 +1,4 @@
-**Add new post:**
+### **Add new post:**
 
 Click on the upload post button at the top of the page. Then, choose a photo, write any text you want and share it!
 
@@ -10,7 +10,7 @@ See the post at your profile
 ![image](https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/14b34fef-f96f-4e76-a542-acdefcfed919)
 
 
-**Editing a post:**
+### **Editing a post:**
 
 Click the edit button on the right side of the post you created. You can see your posts on your profile page. 
 
@@ -22,12 +22,12 @@ How do we get to the profile page? no problem! Click on your name in the bar on 
 
 Change text and replace image as you wish. Click the submit button and your updated post will be published!
 
-**Deleting a post:**
+### **Deleting a post:**
 
 When you click on the edit button mentioned above, you will see a trash button, if you click on it, you will delete the post you created.
 
 
-**Viewing posts in different clients:**
+### **Viewing posts in different clients:**
 
 Once you've made friends with people, you can see their posts and they yours. 
 
