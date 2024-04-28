@@ -8,9 +8,6 @@ After the installation process and running the project, you can now register and
 
 ![image](https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/710f6de6-e3bc-4bef-b187-89a87a63df7c)
 
-
-After registration, the data will be saved on the MongoDB and we will be able to log in without the need for additional registration
-
 ### Android
 
 ![image](https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/3e6bed86-d7ac-481f-b9b8-f63f0912be39)
@@ -18,6 +15,8 @@ After registration, the data will be saved on the MongoDB and we will be able to
 ![image](https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/f9ac549f-0a00-47b2-b7b3-9e12b8e37fa4)
 
 ![image](https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/88dca0de-8b82-47f7-9185-da10e18d5e3d)
+
+After registration, the data will be saved on the MongoDB and we will be able to log in without the need for additional registration
 
 
 ### **Log In:**
