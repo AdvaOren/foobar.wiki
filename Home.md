@@ -52,6 +52,8 @@ Therefore, it should be the connection string on the mongo of the one running th
 
 ### **client side:**
 
+### WEB:
+
 <code> git clone https://github.com/AdvaOren/foobar_DT_WEB.git </code>
 
 <code> git checkout phase4 </code>
@@ -67,6 +69,18 @@ add "jest" to "plugins" in .eslintrc file:
 "plugins": [ "jest", "@typescript-eslint", "react" ]
 
 <code> npm start </code>
+
+### Android:
+
+In order to run this part of the application on Android: the files must be downloaded and run on Android Studio,
+
+(Open Android Studio, select File->open and navigate to the project folder).
+
+<code> git clone https://github.com/AdvaOren/foobar_DT_android.git </code>
+
+<code> cd foobar_DT_android </code>
+
+<code> git checkout phase4 </code>
 
 **Now the program is running and you can start enjoying our Facebook!**
 
