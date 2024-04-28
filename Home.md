@@ -18,7 +18,7 @@ Make sure you have MongoDB installed on your computer. In Linux it is necessary 
 
 <code> https://github.com/AdvaOren/foobar_DT.git </code>
 
-<code> git checkout phase4 </code>
+<code> git checkout phase4_Branch </code>
 
 <code>cd src</code>
 
