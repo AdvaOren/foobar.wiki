@@ -8,13 +8,13 @@ The client environment communicates with a Node.js server, which in turn interac
 
 Below, we will provide detailed instructions for installing and running the program.********
 
-## **installation:**
+## **installation**
 
 Make sure you have MongoDB installed on your computer. In Linux it is necessary to run the following mongo command:
 
 <code>sudo systemctl start mongod</code>
 
-### **install c++ server:**
+### **install c++ server**
 
 <code> https://github.com/AdvaOren/foobar_DT.git </code>
 
@@ -30,7 +30,7 @@ Make sure you have MongoDB installed on your computer. In Linux it is necessary 
 
 He is currently awaiting further information.
 
-### **Node.js server:**
+### **Node.js server**
 
 <code> git clone  https://github.com/AdvaOren/foobar_DAT_server.git </code>
 
@@ -50,9 +50,9 @@ The server assumes that Mongo Dibi is installed and connects to Mongo with the f
 
 Therefore, it should be the connection string on the mongo of the one running the server.
 
-### **client side:**
+### **client side**
 
-### WEB:
+### WEB
 
 <code> git clone https://github.com/AdvaOren/foobar_DT_WEB.git </code>
 
@@ -70,7 +70,7 @@ add "jest" to "plugins" in .eslintrc file:
 
 <code> npm start </code>
 
-### Android:
+### Android
 
 In order to run this part of the application on Android: the files must be downloaded and run on Android Studio,
 
