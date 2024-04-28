@@ -1,22 +1,42 @@
-### **Add new post:**
+### **Add new post**
 
 Click on the upload post button at the top of the page. Then, choose a photo, write any text you want and share it!
+
+### WEB
 
 ![image](https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/8b34d09e-d106-4493-a4d5-6fd369ce5aa4)
 ![image](https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/eaf22a25-c88f-4e94-adf4-8784630c0224)
 
+### Android
+
+![image](https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/db45c105-c610-48e9-bd52-4d779d9db7b0)
+![image](https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/1944f9a6-7f49-4f44-85a2-1b69bcc9b83e)
+
+
 See the post at your profile
 
+### WEB
+
 ![image](https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/14b34fef-f96f-4e76-a542-acdefcfed919)
+
+### Android 
+
+![image](https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/d4edb9c3-7e76-4999-984f-f6653ef30dd8)
 
 
 ### **Editing a post:**
 
 Click the edit button on the right side of the post you created. You can see your posts on your profile page. 
 
+### WEB
+
 ![image](https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/3a270eb7-8d84-495b-9564-598bb5ce2532)
 ![image](https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/19526b5e-3203-4c89-b0ef-513a224b40ec)
 
+### Android
+
+![image](https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/c98852a6-170f-43f8-94ae-b86cb9af203b)
+![image](https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/757fa0a5-c7f7-47d6-ba7c-c21a08bf0a00)
 
 How do we get to the profile page? no problem! Click on your name in the bar on the left and it will take you to your profile page with your posts.
 
