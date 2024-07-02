@@ -1,5 +1,5 @@
 After the installation process and running the project, you can now register and connect to the site.
-<img src="https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/4b193f93-e947-4265-a073-59b2aa485485" width="400" height="300">
+<img src="https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/4b193f93-e947-4265-a073-59b2aa485485" width="600" height="300">
 
 ### **Sign Up**
 
