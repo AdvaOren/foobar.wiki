@@ -22,7 +22,7 @@ Make sure you have MongoDB installed on your computer. In Linux it is necessary 
 
 ### **install c++ server**
 
-<code> https://github.com/AdvaOren/foobar_DT.git </code>
+<code> git clone https://github.com/AdvaOren/foobar_BloomFilter.git </code>
 
 <code>cd src</code>
 
@@ -36,7 +36,7 @@ He is currently awaiting further information.
 
 ### **Node.js server**
 
-<code> git clone  https://github.com/AdvaOren/foobar_DAT_server.git </code>
+<code> git clone  https://github.com/AdvaOren/foobar.git </code>
 
 <code> npm i </code>
 
@@ -62,7 +62,7 @@ Therefore, it should be the connection string on the mongo of the one running th
 2. **Run via the Code Repository**:
    ```sh
    # Clone the repository
-   git clone https://github.com/AdvaOren/foobar_DT_WEB.git
+   git clone https://github.com/AdvaOren/foobar_WEB.git
 
    # Install dependencies
    npm i
