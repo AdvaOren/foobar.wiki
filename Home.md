@@ -1,87 +1,38 @@
-# **Welcome to the foobar wiki!**
+After the installation process and running the project, you can now register and connect to the site.
+<img src="https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/4b193f93-e947-4265-a073-59b2aa485485" width="400" height="300">
 
-In this project, we have developed a Facebook-like application within a client-server environment.
+### **Sign Up**
 
-For the client-side implementation, we utilized React.js along with HTML and CSS languages.
+#### WEB
 
-The client environment communicates with a Node.js server, which in turn interacts with another C++ server. This C++ server is responsible for validating the links embedded within the text of a post to determine if they are potentially malicious.
+<img src="https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/710f6de6-e3bc-4bef-b187-89a87a63df7c" width="400" height="300">
 
-Below, we will provide detailed instructions for installing and running the program.
+#### Android
 
-## Repositories
+<img src="https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/3e6bed86-d7ac-481f-b9b8-f63f0912be39" width="400" height="300">
 
-- **Web Code**: [foobar_WEB](https://github.com/AdvaOren/foobar_WEB.git)
-- **C++ BloomFilter**: [foobar_BloomFilter](https://github.com/AdvaOren/foobar_BloomFilter.git)
-- **Server Code**: This repository contains the server code.
+<img src="https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/f9ac549f-0a00-47b2-b7b3-9e12b8e37fa4" width="400" height="300">
 
-## Installation and Running Instructions
+<img src="https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/88dca0de-8b82-47f7-9185-da10e18d5e3d" width="400" height="300">
 
-Make sure you have MongoDB installed on your computer. In Linux it is necessary to run the following mongo command:
+After registration, the data will be saved on the MongoDB and we will be able to log in without the need for additional registration.
 
-<code>sudo systemctl start mongod</code>
+### **Log In**
 
-### **install c++ server**
+#### WEB
 
-<code> https://github.com/AdvaOren/foobar_DT.git </code>
+<img src="https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/79c4562d-2a27-4902-a470-1935833b356b" width="400" height="300">
 
-<code>cd src</code>
+#### Android
 
-<code>cmake -S . -B build</code>
+<img src="https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/f9f7c1b7-565d-4c72-b938-9b970538df61" width="400" height="300">
 
-<code>cmake --build build</code>
+After login or sign up you get in the app.
 
-<code>./build/project_main</code>
+#### WEB
 
-He is currently awaiting further information.
+<img src="https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/9b3d201f-9786-4380-9577-18bc36f17a3b" width="400" height="300">
 
-### **Node.js server**
+#### Android
 
-<code> git clone  https://github.com/AdvaOren/foobar_DAT_server.git </code>
-
-<code> npm i </code>
-
-<code>npm i custom-env</code>
-
-After running Bloom filter this server can be run by the command
-
-<code> NODE_ENV=local node app.js </code>
-
-The server assumes that Mongo Dibi is installed and connects to Mongo with the following connection string:
-
-'mongodb://localhost:27017/test_database'
-
-Therefore, it should be the connection string on the mongo of the one running the server.
-
-### **client side**
-
-### WEB
-
-1. **Run via the Server**:
-   After starting the server, open your web browser and navigate to [http://localhost:8080](http://localhost:8080) to access the application.
-
-2. **Run via the Code Repository**:
-   ```sh
-   # Clone the repository
-   git clone https://github.com/AdvaOren/foobar_DT_WEB.git
-
-   # Install dependencies
-   npm i
-
-   # Start the application
-   npm start
-
-
-### Android
-
-In order to run this part of the application on Android: the files must be downloaded and run on Android Studio,
-
-(Open Android Studio, select File->open and navigate to the project folder).
-
-<code> git clone https://github.com/AdvaOren/foobar_DT_android.git </code>
-
-<code> cd foobar_DT_android </code>
-
-<code> git checkout phase4 </code>
-
-**Now the program is running and you can start enjoying our Facebook!**
-
+<img src="https://github.com/AdvaOren/foobar_DAT_server/assets/63063885/2d0e9b35-a6f5-4139-9617-8b2371573947" width="400" height="300">
