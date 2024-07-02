@@ -6,9 +6,15 @@ For the client-side implementation, we utilized React.js along with HTML and CSS
 
 The client environment communicates with a Node.js server, which in turn interacts with another C++ server. This C++ server is responsible for validating the links embedded within the text of a post to determine if they are potentially malicious.
 
-Below, we will provide detailed instructions for installing and running the program.********
+Below, we will provide detailed instructions for installing and running the program.
 
-## **installation**
+## Repositories
+
+- **Web Code**: [foobar_WEB](https://github.com/AdvaOren/foobar_WEB.git)
+- **C++ BloomFilter**: [foobar_BloomFilter](https://github.com/AdvaOren/foobar_BloomFilter.git)
+- **Server Code**: This repository contains the server code.
+
+## Installation and Running Instructions
 
 Make sure you have MongoDB installed on your computer. In Linux it is necessary to run the following mongo command:
 
