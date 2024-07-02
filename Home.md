@@ -24,8 +24,6 @@ Make sure you have MongoDB installed on your computer. In Linux it is necessary 
 
 <code> https://github.com/AdvaOren/foobar_DT.git </code>
 
-<code> git checkout phase4_Branch </code>
-
 <code>cd src</code>
 
 <code>cmake -S . -B build</code>
@@ -39,8 +37,6 @@ He is currently awaiting further information.
 ### **Node.js server**
 
 <code> git clone  https://github.com/AdvaOren/foobar_DAT_server.git </code>
-
-<code> git checkout phase4 </code>
 
 <code> npm i </code>
 
@@ -60,21 +56,20 @@ Therefore, it should be the connection string on the mongo of the one running th
 
 ### WEB
 
-<code> git clone https://github.com/AdvaOren/foobar_DT_WEB.git </code>
+1. **Run via the Server**:
+   After starting the server, open your web browser and navigate to [http://localhost:8080](http://localhost:8080) to access the application.
 
-<code> git checkout phase4 </code>
+2. **Run via the Code Repository**:
+   ```sh
+   # Clone the repository
+   git clone https://github.com/AdvaOren/foobar_DT_WEB.git
 
-<code> npm i </code>
+   # Install dependencies
+   npm i
 
-<code> npm install eslint jest --save-dev </code>
+   # Start the application
+   npm start
 
-<code> npm install eslint-plugin-jest --save-dev </code>
-
-add "jest" to "plugins" in .eslintrc file:
-
-"plugins": [ "jest", "@typescript-eslint", "react" ]
-
-<code> npm start </code>
 
 ### Android
 
